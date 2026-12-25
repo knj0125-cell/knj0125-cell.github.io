@@ -27,7 +27,7 @@ areas:
       <li>
         <time datetime="{{ paper.year }}">{{ paper.year }}</time>
         <div>{{ paper.title | escape }}
-          <div class="metadata">{% if paper.authors %}{{ paper.authors | escape }} · {% endif %}{{ paper.venue | escape }}</div>
+          <div class="metadata">{% include citation.html paper=paper %}</div>
         </div>
       </li>
       {% endfor %}

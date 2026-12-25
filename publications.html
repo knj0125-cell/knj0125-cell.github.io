@@ -7,11 +7,14 @@ permalink: /publications/
 {% assign types = '학술지,학술대회' | split: ',' %}
 {% assign regions = '국제,국내' | split: ',' %}
 <div class="filters" hidden>
-  <div class="publication-tabs" role="tablist" aria-label="논문 유형">
-    {% for type in types %}
-    {% assign papers = site.data.publications | where: 'type', type %}
-    <button type="button" role="tab" id="tab-{{ forloop.index }}" aria-controls="papers-{{ forloop.index }}" aria-selected="{{ forloop.first }}">{{ type }} <span>{{ papers.size }}</span></button>
-    {% endfor %}
+  <div class="publication-tools">
+    <div class="publication-tabs" role="tablist" aria-label="논문 유형">
+      {% for type in types %}
+      {% assign papers = site.data.publications | where: 'type', type %}
+      <button type="button" role="tab" id="tab-{{ forloop.index }}" aria-controls="papers-{{ forloop.index }}" aria-selected="{{ forloop.first }}">{{ type }} <span>{{ papers.size }}</span></button>
+      {% endfor %}
+    </div>
+    <button type="button" id="citation-mode">MDPI 인용 보기</button>
   </div>
   <div class="filter-row">
     <div class="choices" role="group" aria-label="국제·국내 구분">

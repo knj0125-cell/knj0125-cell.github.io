@@ -44,8 +44,11 @@ h2{font-size:22px;letter-spacing:-.7px}
 .record span{font-variant-numeric:tabular-nums}
 .download,h2 small{font-size:13px;color:#555;font-weight:400}
 .filters{position:sticky;top:0;background:white;padding:0 0 12px;border-bottom:1px solid #ddd;z-index:1}
-.publication-tabs,.filter-row,.finder,.choices{display:flex;align-items:center}
-.publication-tabs{gap:28px;border-bottom:1px solid #ccc}
+.publication-tools,.publication-tabs,.filter-row,.finder,.choices{display:flex;align-items:center}
+.publication-tools{justify-content:space-between;border-bottom:1px solid #ccc;flex-wrap:wrap}
+.publication-tabs{gap:28px}
+#citation-mode{font-size:13px;padding:8px 0;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#bbb}
+#citation-mode:hover{color:#111;text-decoration-color:currentColor}
 .filter-row{justify-content:space-between;gap:12px;margin-top:12px}
 .finder{gap:10px;width:min(100%,420px)}
 .choices{gap:4px}
@@ -76,6 +79,9 @@ h2{font-size:22px;letter-spacing:-.7px}
 .year .paper h3{font-size:15px}
 .year .paper a:hover{color:black}
 .metadata{color:#606060}
+.reference{color:#333;line-height:1.6;font-size:14px}
+.reference a:hover{text-decoration:underline}
+.reference .doi{color:#555}
 time{font:20px/1.45 Georgia,serif;color:#333}
 h3{font-size:18px;line-height:1.5;color:#171717;margin-bottom:4px;font-weight:600}
 .heading{flex-direction:row-reverse;justify-content:flex-end;gap:8px;margin-bottom:14px}
@@ -123,6 +129,8 @@ h3{font-size:17px}
 footer .bar{flex-wrap:wrap;gap:6px;font-size:12px}
 }
 @media(max-width:400px){
+.publication-tabs{gap:14px}
+.publication-tabs span{font-size:12px;margin-left:0}
 nav:has(a:nth-child(5)){display:grid;grid-template-columns:repeat(3,1fr)}
 .profile{display:grid;grid-template-columns:auto 1fr;gap:10px 16px}
 .identity{display:contents}

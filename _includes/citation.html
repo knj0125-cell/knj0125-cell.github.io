@@ -1,0 +1,7 @@
+{%- assign entry = include.paper -%}
+{%- if entry.authors -%}<span class="authors">{{ entry.authors | escape }}</span> · {% endif -%}
+<span class="venue">{{ entry.venue | escape }}</span>
+{%- if entry.volume %} <span class="volume">{{ entry.volume | escape }}</span>{% if entry.issue %}({{ entry.issue | escape }}){% endif %}{% endif -%}
+{%- if entry.pages or entry.article_number %}, <span class="locator">{{ entry.pages | default: entry.article_number | escape }}</span>{% endif -%}
+{%- if entry.note %} · <span class="note">{{ entry.note | escape }}</span>{% endif -%}
+{%- if entry.pdf %} <a class="all" href="{{ entry.pdf | relative_url }}">PDF</a>{% endif -%}
