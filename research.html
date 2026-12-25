@@ -3,19 +3,39 @@ layout: default
 title: 연구 소개
 english: Research
 permalink: /research/
+areas:
+  - id: security
+    title: 기계학습을 이용한 정보보안
+    summary: 네트워크 트래픽에서 침입 탐지에 필요한 특징을 선별하는 방법을 연구합니다. 악성코드 분석에서는 안드로이드 앱의 함수 호출 관계와 실행 파일을 이미지로 표현한 데이터를 이용합니다.
+  - id: behavior
+    title: 이상행동탐지 및 특징분석
+    summary: 무인매장 CCTV 영상에서 사람의 동작을 구분하고 이상행동을 탐지합니다. 영상과 소리 중 하나가 누락되거나 두 신호가 시간상 어긋날 때 탐지 결과가 어떻게 달라지는지도 살펴봅니다.
+  - id: trajectory
+    title: 이동 궤적 예측
+    summary: 항공기의 착륙 과정에서 운항 상태가 바뀌는 시점에 주목해 ADS-B 관측 자료로 이후 비행 경로를 예측합니다. 보행자 연구에서는 사람 사이의 거리와 개인 공간을 이동 경로 예측에 반영합니다.
 ---
+{% for area in page.areas %}
+{% assign selected = site.data.publications | where: 'research_area', area.id %}
 <section class="area">
-<h2>기계학습을 이용한 정보보안</h2>
-<p>네트워크 트래픽에서 침입 탐지에 필요한 특징을 선별하는 방법을 연구합니다. 악성코드 분석에서는 안드로이드 앱의 함수 호출 관계와 실행 파일을 이미지로 표현한 데이터를 이용합니다.</p>
+  <h2>{{ area.title }}</h2>
+  <div>
+    <p>{{ area.summary }}</p>
+    {% if selected.size > 0 %}
+    <h3>대표논문</h3>
+    <ul class="area-papers">
+      {% for paper in selected limit:3 %}
+      <li>
+        <time datetime="{{ paper.year }}">{{ paper.year }}</time>
+        <div>{{ paper.title | escape }}
+          <div class="metadata">{% if paper.authors %}{{ paper.authors | escape }} · {% endif %}{{ paper.venue | escape }}</div>
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+  </div>
 </section>
-<section class="area">
-<h2>이상행동탐지 및 특징분석</h2>
-<p>무인매장 CCTV 영상에서 사람의 동작을 구분하고 이상행동을 탐지합니다. 영상과 소리 중 하나가 누락되거나 두 신호가 시간상 어긋날 때 탐지 결과가 어떻게 달라지는지도 살펴봅니다.</p>
-</section>
-<section class="area">
-<h2>이동 궤적 예측</h2>
-<p>항공기의 착륙 과정에서 운항 상태가 바뀌는 시점에 주목해 ADS-B 관측 자료로 이후 비행 경로를 예측합니다. 보행자 연구에서는 사람 사이의 거리와 개인 공간을 이동 경로 예측에 반영합니다.</p>
-</section>
+{% endfor %}
 <div class="profile-links"><a href="{{ '/publications/' | relative_url }}">논문 전체 보기</a></div>
 <section class="records">
 <h2>연구 과제</h2>

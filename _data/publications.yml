@@ -5,6 +5,7 @@
   venue: "Applied Sciences 16, 11601"
   authors: "NaeJoung Kwak, GoEun Kim, YuJeong An, JooYoung Park, ByoungYup Lee"
   url: "https://doi.org/10.3390/app162311601"
+  research_area: security
   featured: true
 - year: 2026
   region: "국내"
@@ -13,6 +14,7 @@
   venue: "한국산학기술학회논문지 27(11), 1–8"
   authors: "곽내정"
   url: "https://doi.org/10.5762/KAIS.2026.27.11.1"
+  research_area: trajectory
 - year: 2026
   region: "국내"
   type: "학술지"
@@ -20,6 +22,7 @@
   venue: "한국건강사회융합연구 5(2), 252–274"
   authors: "곽내정"
   url: "https://doi.org/10.64763/kc.2026.5.2.252"
+  research_area: behavior
 - year: 2026
   region: "국내"
   type: "학술지"
@@ -41,6 +44,7 @@
   venue: "한국콘텐츠학회논문지 26(7)"
   authors: "김고은, 박주영, 안유정, 곽내정, 이병엽"
   url: "https://doi.org/10.5392/JKCA.2026.26.07.038"
+  research_area: behavior
 - year: 2026
   region: "국내"
   type: "학술지"
@@ -48,6 +52,7 @@
   venue: "한국콘텐츠학회논문지 26(7)"
   authors: "이치카와 후우카, 곽내정, 이병엽"
   url: "https://doi.org/10.5392/JKCA.2026.26.07.085"
+  research_area: trajectory
 - year: 2026
   region: "국내"
   type: "학술대회"
@@ -83,6 +88,7 @@
   venue: "Applied Sciences 16, 4100"
   authors: "Woo Jin Jung, Nae-Joung Kwak, Byoung-Yup Lee"
   url: "https://doi.org/10.3390/app16094100"
+  research_area: security
   featured: true
 - year: 2026
   region: "국제"
@@ -91,6 +97,7 @@
   venue: "Applied Sciences 16, 2670"
   authors: "Gyumin Kim, Dongmin Yoon, NaeJoung Kwak, ByoungYup Lee"
   url: "https://doi.org/10.3390/app16062670"
+  research_area: security
   featured: true
 - year: 2026
   region: "국내"
@@ -162,6 +169,7 @@
   venue: "Applied Sciences 15, 10739"
   authors: "NaeJoung Kwak, ByoungYup Lee"
   url: "https://doi.org/10.3390/app151910739"
+  research_area: trajectory
 - year: 2025
   region: "국내"
   type: "학술지"
@@ -221,6 +229,7 @@
   venue: "International Journal of Contents 20(4), 84–95"
   authors: "Naejoung Kwak, Byoungyup Lee"
   url: "https://doi.org/10.5392/IJoC.2024.20.4.084"
+  research_area: behavior
 - year: 2024
   region: "국내"
   type: "학술지"

@@ -84,6 +84,11 @@ h3{font-size:18px;line-height:1.5;color:#171717;margin-bottom:4px;font-weight:60
 .sub>.all{display:inline-block;margin-top:24px}
 .area{grid-template-columns:28% 1fr;gap:12px;font-size:16px;color:#333}
 .area h2,.courses h3{font-size:20px}
+.area h3{font-size:14px;margin:18px 0 8px}
+.area-papers{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.area-papers li{display:grid;grid-template-columns:3.2em 1fr;font-size:15px;line-height:1.45;color:#202020}
+.area-papers time{font:inherit;font-variant-numeric:tabular-nums;color:#555}
+.area-papers .metadata{font-size:13px;margin-top:2px}
 .courses h3{margin-top:30px}
 .courses ul{padding:0;list-style:none;margin:10px 0 30px;border-top:1px solid #ddd}
 .courses a{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid #ddd}
