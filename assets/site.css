@@ -43,27 +43,38 @@ h2{font-size:22px;letter-spacing:-.7px}
 .record span,.record p{font-size:14px;color:#555}
 .record span{font-variant-numeric:tabular-nums}
 .download,h2 small{font-size:13px;color:#555;font-weight:400}
-.filters{position:sticky;top:0;background:white;padding:8px 0;border-bottom:1px solid #ddd;z-index:1}
-.finder,.choices{display:flex;align-items:center;gap:12px}
-.choices{gap:21px;margin-top:5px}
+.filters{position:sticky;top:0;background:white;padding:0 0 12px;border-bottom:1px solid #ddd;z-index:1}
+.publication-tabs,.filter-row,.finder,.choices{display:flex;align-items:center}
+.publication-tabs{gap:28px;border-bottom:1px solid #ccc}
+.filter-row{justify-content:space-between;gap:12px;margin-top:12px}
+.finder{gap:10px;width:min(100%,420px)}
+.choices{gap:4px}
 .filters button,.filters input,.filters select{background:white;font:inherit;font-size:14px;color:#555;border:0}
-.filters button{cursor:pointer;padding:6px 0;border-bottom:2px solid transparent}
-.filters button:nth-child(4){margin-left:10px}
-.filters button[aria-pressed=true],.filters button:hover{color:#111;border-color:currentColor}
+.filters button{cursor:pointer;white-space:nowrap}
+.publication-tabs button{background:transparent;font-size:17px;font-weight:600;padding:8px 0;margin-bottom:-1px;border-bottom:2px solid transparent}
+.publication-tabs span{font-size:14px;font-weight:400;margin-left:3px}
+.publication-tabs button[aria-selected=true],.publication-tabs button:hover{color:#111;border-color:currentColor}
+.choices button{padding:6px 15px;border-radius:4px}
+.choices button:hover{background:#eee}
+.choices button[aria-pressed=true]{background:#222;color:white}
 .filters input,.filters select{border:1px solid #bbb;border-radius:4px;padding:6px 8px;height:38px}
 .filters input{flex:1;min-width:0}
 .filters select{width:110px}
 #empty{margin:24px 0}
+#empty button{border:0;background:none;text-decoration:underline;font:inherit;cursor:pointer}
 .filters[hidden],.year[hidden],.year .paper[hidden]{display:none}
-#result{font-size:14px;color:#555}
-.year{display:grid;grid-template-columns:72px 1fr;margin-top:17px;border-top:1px solid #aaa}
-.year h2{padding:8px 0;font-size:18px;font-variant-numeric:tabular-nums}
+#result{font-size:14px;color:#555;min-width:3em;text-align:right;font-variant-numeric:tabular-nums}
+.publication-group{margin-top:24px}
+.publication-group h2{font-size:20px;border-bottom:1px solid #222;padding-bottom:6px}
+.publication-group small{margin-left:5px;letter-spacing:0}
+.year{display:grid;grid-template-columns:72px 1fr}
+.year+.year{border-top:1px solid #bbb}
+.year time{display:block;padding:8px 0;font:600 17px/1.4 "Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
 .year .paper{display:block;padding:8px 0;line-height:1.48;font-size:13px}
 .year .paper:last-child{border-bottom:0}
 .paper h3{font-size:16px;margin:0 0 2px;line-height:1.45}
 .year .paper h3{font-size:15px}
 .year .paper a:hover{color:black}
-.tag{color:#424242}
 .metadata{color:#606060}
 time{font:20px/1.45 Georgia,serif;color:#333}
 h3{font-size:18px;line-height:1.5;color:#171717;margin-bottom:4px;font-weight:600}
@@ -93,12 +104,11 @@ h1 span{display:block;font-size:19px;margin:3px 0}
 .area,.paper{display:block;padding:16px 0}
 .record,.year{display:block}
 .record span{display:block;margin-bottom:3px}
-.year h2{padding:6px 0 0}
-.choices{gap:6px 13px}
-.filters button:nth-child(4){margin-left:0}
-.finder{gap:6px}
+.year time{padding:8px 0 0}
+.filter-row{align-items:stretch;flex-direction:column;gap:10px}
+.finder{width:100%;gap:6px}
 .filters select{width:95px}
-.filters button{font-size:13px}
+.publication-tabs button{font-size:16px}
 .area h2{margin-bottom:8px}
 time{font-size:17px}
 h3{font-size:17px}
@@ -117,6 +127,5 @@ nav:has(a:nth-child(5)){display:grid;grid-template-columns:repeat(3,1fr)}
 address{grid-column:1/-1;line-height:1.95}
 }
 @media(max-width:490px){
-.choices{justify-content:space-between;gap:3px}
 .filters{position:static}
 }

@@ -4,29 +4,47 @@ title: 논문
 english: Publications
 permalink: /publications/
 ---
-{% assign groups = site.data.publications | group_by: 'year' %}
-<div class="filters" role="group" aria-label="논문 검색 및 분류" hidden>
-<div class="finder">
-<input type="search" placeholder="제목, 저자, 학회 검색" aria-label="논문 검색">
-<select aria-label="발표 연도">
-<option value="">모든 연도</option>
-{% for group in groups %}<option>{{ group.name }}</option>{% endfor %}
-</select>
-<span id="result" role="status">전체 {{ site.data.publications.size }}편</span>
+{% assign types = '학술지,학술대회' | split: ',' %}
+{% assign regions = '국제,국내' | split: ',' %}
+<div class="filters" hidden>
+  <div class="publication-tabs" role="tablist" aria-label="논문 유형">
+    {% for type in types %}
+    {% assign papers = site.data.publications | where: 'type', type %}
+    <button type="button" role="tab" id="tab-{{ forloop.index }}" aria-controls="papers-{{ forloop.index }}" aria-selected="{{ forloop.first }}">{{ type }} <span>{{ papers.size }}</span></button>
+    {% endfor %}
+  </div>
+  <div class="filter-row">
+    <div class="choices" role="group" aria-label="국제·국내 구분">
+      <button type="button" data-region="" aria-pressed="true">전체</button>
+      {% for region in regions %}
+      <button type="button" data-region="{{ region }}" aria-pressed="false">{{ region }}</button>
+      {% endfor %}
+    </div>
+    <div class="finder">
+      <input type="search" placeholder="제목, 저자, 게재처 검색" aria-label="논문 검색">
+      <select aria-label="발표 연도"><option value="">모든 연도</option></select>
+      <span id="result" role="status"></span>
+    </div>
+  </div>
 </div>
-<div class="choices">
-{% assign filters = '전체,국내,국제,학술지,학술대회' | split: ',' %}
-{% for label in filters %}
-<button type="button" data-filter="{{ label }}" aria-pressed="{{ forloop.first }}">{{ label }}</button>
+<p id="empty" hidden>검색 결과가 없습니다. <button type="button">검색 조건 초기화</button></p>
+{% for type in types %}
+{% assign papers = site.data.publications | where: 'type', type %}
+<div role="tabpanel" id="papers-{{ forloop.index }}" aria-labelledby="tab-{{ forloop.index }}">
+  {% for region in regions %}
+  {% assign regional = papers | where: 'region', region %}
+  {% assign years = regional | group_by: 'year' | sort: 'name' | reverse %}
+  <section class="publication-group" data-region="{{ region }}">
+    <h2>{{ region }} {{ type }} <small>{{ regional.size }}편</small></h2>
+    {% for group in years %}
+    <div class="year" role="group" aria-label="{{ group.name }}년" data-year="{{ group.name }}">
+      <time datetime="{{ group.name }}">{{ group.name }}</time>
+      <div>{% include papers.html entries=group.items %}</div>
+    </div>
+    {% endfor %}
+  </section>
+  {% endfor %}
+</div>
 {% endfor %}
-</div>
-</div>
-<p id="empty" hidden>검색 결과가 없습니다. 다른 검색어를 입력하거나 ‘전체’로 초기화하세요.</p>
-{% for group in groups %}
-<section class="year">
-<h2>{{ group.name }}</h2>
-<div>{% include papers.html entries=group.items %}</div>
-</section>
-{% endfor %}
-<script src="{{ '/assets/publications.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/publications.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 <a class="all" href="#main">논문 목록 처음으로 ↑</a>

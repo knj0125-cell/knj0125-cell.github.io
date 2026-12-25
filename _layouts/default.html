@@ -6,7 +6,7 @@
 {% assign profile = site.data.profile %}
 <title>{% if page.title %}{{ page.title }} · {% endif %}{{ profile.name }} | {{ profile.department }}</title>
 <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
 <body>
 <a class="skip" href="#main">본문 바로가기</a>
