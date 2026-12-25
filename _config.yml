@@ -1,0 +1,19 @@
+baseurl: ""
+kramdown:
+  input: Kramdown
+exclude:
+  - tools
+  - README.md
+  - materials/README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - preview.ps1
+  - career.html
+  - teaching.html
+  - teaching
+  - materials
+  - assets/teaching.css
+  - assets/gallery-portrait.jpg
+  - assets/portrait.jpg
+  - assets/portrait.svg

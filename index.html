@@ -1,0 +1,38 @@
+---
+layout: default
+---
+{% assign profile = site.data.profile %}
+<div class="wrap home">
+<section class="profile">
+<div class="headshot"><img class="portrait" src="{{ profile.photo | relative_url }}" alt="{{ profile.name }} {{ profile.role }}" width="318" height="424"></div>
+<div class="identity">
+<h1>{{ profile.name }} <span lang="en">{{ profile.english }}</span></h1>
+<p><a href="{{ profile.source }}">{{ profile.department }}</a> {{ profile.role }}</p>
+<address>
+<a href="mailto:{{ profile.email }}">{{ profile.email }}</a>
+<span>{{ profile.office }} &nbsp;·&nbsp; <a href="tel:{{ profile.phone }}">{{ profile.phone }}</a></span>
+</address>
+</div>
+</section>
+<div class="summary">
+<p>기계학습을 이용한 네트워크 침입 탐지와 악성코드 분석을 연구합니다. 영상과 소리에서 이상행동을 찾고, 항공기와 보행자의 이동 궤적을 예측하는 연구도 진행하고 있습니다.</p>
+{% unless site.exclude contains 'career.html' %}
+<p>{{ site.data.career_summary | escape }}</p>
+{% endunless %}
+<div class="profile-links">
+{% unless site.exclude contains 'career.html' %}<a href="{{ '/career/' | relative_url }}">학력·경력</a>{% endunless %}
+<a href="{{ '/research/' | relative_url }}">연구 분야와 과제</a>
+</div>
+</div>
+<section>
+<div class="bar"><h2>대표 논문</h2><a class="all" href="{{ '/publications/' | relative_url }}">논문 전체 보기 →</a></div>
+{% assign selected = site.data.publications | where: "featured", true %}
+{% include papers.html entries=selected home=true count=3 %}
+</section>
+{% unless site.exclude contains 'teaching.html' %}
+<section>
+<div class="bar"><h2>강의 <small>예시 자료</small></h2><a class="all" href="{{ '/teaching/' | relative_url }}">강의 자료 →</a></div>
+<div class="profile-links">{% assign courses = site.pages | where: "layout", "course" | sort: "title" %}{% for course in courses %}<a href="{{ course.url | relative_url }}">{{ course.title }}</a>{% endfor %}</div>
+</section>
+{% endunless %}
+</div>

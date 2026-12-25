@@ -1,0 +1,96 @@
+- period: "2024"
+  title: 언어학적 특징을 고려한 자연어 처리 기반 한국어 요약 시스템
+  place: 배재대학교 AI·SW중심대학사업단
+  role: 연구책임자
+- period: "2023"
+  title: 인체치수데이터를 활용한 체지방율 분석 모델 설계 및 구현
+  place: 배재대학교 AI·SW중심대학사업단
+  role: 연구책임자
+- period: "2021.06 – 2021.08"
+  title: 인공지능을 이용한 개인 보호장비 및 마스크 착용 자동 검출 기술 개발
+  place: 배재대학교 AI·SW중심대학사업단
+  role: 연구책임자
+- period: "2018.06 – 2020.02"
+  title: 딥러닝 기반 CCTV 영상을 이용한 의미기반 보행자 행위 인식 기법에 대한 연구
+  place: 한국연구재단
+  role: 참여연구원
+- period: "2016.09 – 2018.03"
+  title: 날씨와 센싱 정보를 이용한 비닐하우스 자동제어 방법 및 직관적인 제어 패널 개발
+  place: 중소기업청
+  role: 참여연구원
+- period: "2015.10 – 2016.10"
+  title: 영상데이터 처리 기술을 활용한 기술유출 방지 시스템
+  place: 중소기업청
+  role: 참여연구원
+- period: "2015.07 – 2017.06"
+  title: Hall Sensor Matrix를 이용한 골프 퍼팅연습 장치 개발
+  place: 중소기업청
+  role: 참여연구원
+- period: "2010.05 – 2015.04"
+  title: Web3D 환경에서 다중 카메라를 이용한 지능형 감시시스템에 대한 연구
+  place: 교육과학기술부
+  role: 참여연구원
+- period: "2009.08 – 2010.07"
+  title: Multi-agent 기반 분산전원 운영기초기술개발
+  place: 기초전력연구원
+  role: 참여연구원
+- period: "2009.06 – 2009.11"
+  title: 무선통신 ERP/EIRP 측정기술 및 기준연구
+  place: ETRI
+  role: 참여연구원
+- period: "2009.03 – 2010.02"
+  title: Computed Radiography에 의한 보일러튜브 검사기술 개발
+  place: 한국전력공사 전력연구원
+  role: 참여연구원
+- period: "2008.09 – 2008.11"
+  title: 멀티미디어 플레이어 보드의 동작 특성 및 기능 분석
+  place: ETRI
+  role: 애로기술지도
+- period: "2008.07 – 2009.02"
+  title: Full-Color 벽면조명을 위한 RGB LED 디지털 제어 기술개발
+  place: 중소기업청
+  role: 연구책임자
+- period: "2007.11 – 2008.01"
+  title: 비디오 신호의 복호 및 디스플레이 프로그램 작성 및 보완기술
+  place: ETRI
+  role: 애로기술지도
+- period: "2007.07 – 2008.02"
+  title: LED BLU의 분할구동(Local Dimming)을 위한 영상처리 기술 개발
+  place: 중소기업청
+  role: 연구책임자
+- period: "2007.07 – 2008.01"
+  title: UCC 서비스 모델 연구
+  place: ETRI
+  role: 참여연구원
+- period: "2007.07 – 2007.11"
+  title: 영상정보를 활용한 안테나 측정 시스템의 자동 설정 기술 연구
+  place: ETRI
+  role: 연구책임자
+- period: "2006.07 – 2007.06"
+  title: T-DMB에서 LCD 화면에 적합한 영상화질 개선에 관한 연구
+  place: 학술진흥재단
+  role: 연구책임자
+- period: "2004.06 – 2004.12"
+  title: 기하학적 변환과 미분 방정식을 이용한 영상 처리의 이해
+  place: 한국여성공학기술인협회
+  role: 책임연구원
+- period: "1999.07 – 1999.12"
+  title: 연계전공 신규 교과목 개발
+  place: 충북대학교
+  role: 연구보조원
+- period: "1999.06 – 2000.05"
+  title: 전자회로실험 전산화 구축
+  place: 충북대학교 국책대학추진사업단
+  role: 연구보조원
+- period: "1998.06 – 1999.05"
+  title: 가상대학 멀티미디어 정보처리 및 데이터 통신 교재 개발
+  place: 정보통신연구관리단
+  role: 연구보조원
+- period: "1998.01 – 1998.12"
+  title: 칼라 영상에 대한 적응적 디더링 방법
+  place: 정보통신연구관리단
+  role: 연구보조원
+- period: "1997.11 – 1998.02"
+  title: 정보통신 실험 및 정보 응용 실험 교재 개발 연구
+  place: 충북대학교 국책대학추진사업단
+  role: 연구보조원

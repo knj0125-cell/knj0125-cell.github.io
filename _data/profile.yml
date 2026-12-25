@@ -1,0 +1,14 @@
+name: 곽내정
+english: Naejoung Kwak
+role: 부교수
+department: 배재대학교 정보보안학과
+photo: /assets/profile-photo.jpg
+email: knj0125@pcu.ac.kr
+office: 소월관 107호
+phone: 042-520-5068
+source: https://hakgwa.pcu.ac.kr/security/28/professor/25401703/299
+bio: |
+  배재대학교 정보보안학과에서 영상 신호처리와 컴퓨터 비전을 연구합니다. 주요 관심사는 영상 속 사람의 움직임과 표정을 분석해 위험 상황을 인식하는 것입니다.
+
+  보행자의 관절 위치와 시간에 따른 움직임을 분석해 행동을 구분하고, 얼굴 표정에서 위험을 감지하는 방법을 연구해 왔습니다. 이 연구를 작업 현장의 안전 문제로 확장해, 딥러닝과 전이학습으로 안전모와 마스크 착용 여부를 판별하는 기술을 개발했습니다.
+interests: [영상 신호처리, 객체·행동 인식, 상황인지, 딥러닝]

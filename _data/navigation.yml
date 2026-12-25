@@ -1,0 +1,8 @@
+- label: 홈
+  path: /
+- label: 연구 소개
+  path: /research/
+- label: 논문
+  path: /publications/
+- label: 특허·SW
+  path: /patents/
