@@ -29,8 +29,7 @@ address a{display:inline-block;white-space:nowrap}
 .summary,.bio{font-size:17px;line-height:1.78;letter-spacing:-.2px;color:#333;margin:28px 0 38px}
 .summary p+p,.bio p+p{margin-top:14px}
 .profile-links{display:flex;flex-wrap:wrap;gap:7px 20px;margin-top:14px;font-size:15px}
-.profile-links a,.sources a{text-decoration:underline;text-underline-offset:4px;text-decoration-color:#999}
-.sources{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:9px;font-size:14px}
+.profile-links a{text-decoration:underline;text-underline-offset:4px;text-decoration-color:#999}
 h2{font-size:22px;letter-spacing:-.7px}
 .home .bar,.heading{border-bottom:1px solid #222;padding-bottom:10px;align-items:baseline}
 .home section+section{margin-top:28px}
