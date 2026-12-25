@@ -251,6 +251,20 @@
   title: "Deepfake Detection Using Deep Learning – A Survey"
   venue: "14th ICAEIC, p. 256"
 - year: 2024
+  region: "국제"
+  type: "학술대회"
+  title: "Android Malware Detection Using Deep Learning: Survey"
+  venue: "12th ICAEIC · 포스터 발표 · 미국 하와이 호놀룰루, 2024. 1. 16.–19."
+  authors: "NaeJoung Kwak"
+  url: "https://ictaes.org/conference/archive/12th-icaeic-2024/"
+- year: 2024
+  region: "국제"
+  type: "학술대회"
+  title: "Review on Malicious Codes Detection Using Deep Learning"
+  venue: "12th ICAEIC · 포스터 발표 · 미국 하와이 호놀룰루, 2024. 1. 16.–19."
+  authors: "NaeJoung Kwak"
+  url: "https://ictaes.org/conference/archive/12th-icaeic-2024/"
+- year: 2024
   region: "국내"
   type: "학술지"
   title: "Deep Learning Applied Abnormal Human Behavior Detection in Video Surveillance Systems – A Survey"
