@@ -67,8 +67,6 @@ function referenceFor(paper, year) {
     doi.textContent = doi.href;
     reference.append(" ", doi);
   }
-  const note = field(".note");
-  if (note) reference.append(" (" + note + ")");
   return reference;
 }
 

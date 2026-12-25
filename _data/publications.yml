@@ -81,7 +81,6 @@
   authors: "Min Jeon, Tae Sung Park, Chae Won Lee, Byoung-Yup Lee, Nae Joung Kwak"
   venue: "한국콘텐츠학회 ICCC 2026"
   pages: "151–152"
-  note: "국제 캡스톤 디자인 경진대회 D-2 세션 포스터 2번"
   url: "https://kocona.or.kr/pages/conference.php?ac_id=64"
 - year: 2026
   region: "국제"
@@ -90,7 +89,6 @@
   authors: "Chae-Won Lee, Nae-Joung Kwak, Byoung-Yup Lee"
   venue: "한국콘텐츠학회 ICCC 2026"
   pages: "349–350"
-  note: "포스터 004"
   url: "https://kocona.or.kr/pages/conference.php?ac_id=64"
 - year: 2026
   region: "국제"
@@ -99,7 +97,6 @@
   authors: "Yu Jeong An, Nae Joung Kwak, Byeong-Yeop Lee"
   venue: "한국콘텐츠학회 ICCC 2026"
   pages: "383–384"
-  note: "포스터 020"
   url: "https://kocona.or.kr/pages/conference.php?ac_id=64"
 - year: 2026
   region: "국제"
@@ -108,7 +105,6 @@
   authors: "Tae Sung Park, Min Jeon, Chae Won Lee, Byeong Yeop Lee, Nae Joung Kwak"
   venue: "한국콘텐츠학회 ICCC 2026"
   pages: "577–578"
-  note: "포스터 108"
   url: "https://kocona.or.kr/pages/conference.php?ac_id=64"
 - year: 2026
   region: "국내"
@@ -353,7 +349,6 @@
   title: "Android Malware Detection Using Deep Learning: Survey"
   authors: "NaeJoung Kwak"
   venue: "12th ICAEIC"
-  note: "포스터 발표 · 미국 하와이 호놀룰루, 2024. 1. 16.–19."
   url: "https://ictaes.org/conference/archive/12th-icaeic-2024/"
 - year: 2024
   region: "국제"
@@ -361,7 +356,6 @@
   title: "Review on Malicious Codes Detection Using Deep Learning"
   authors: "NaeJoung Kwak"
   venue: "12th ICAEIC"
-  note: "포스터 발표 · 미국 하와이 호놀룰루, 2024. 1. 16.–19."
   url: "https://ictaes.org/conference/archive/12th-icaeic-2024/"
 - year: 2024
   region: "국내"
@@ -480,7 +474,6 @@
   authors: "NaeJoung Kwak, DongJu Kim"
   venue: "9th ICAEIC"
   pages: "183–186"
-  note: "국내 개최 (제주, 2022. 7. 13.–15.)"
   url: "https://ictaes.org/conference/archive/9th-icaeic-2022/"
 - year: 2022
   region: "국제"
@@ -612,7 +605,7 @@
   title: "확장 합성곱 신경망을 통한 이미지 분류"
   authors: "신현준, 곽내정, 송특섭"
   venue: "한국정보통신학회 추계종합학술대회"
-  note: "발표 18-07 · 우수논문상"
+  note: "우수논문상"
 - year: 2020
   region: "국내"
   type: "학술지"
@@ -629,14 +622,12 @@
   title: "실시간 다중 크기 검출을 위한 확장 합성곱 모듈을 적용한 싱글 샷 다중박스 검출기"
   authors: "신현준, 김상혁, 곽내정, 송특섭"
   venue: "한국멀티미디어학회 하계학술발표대회"
-  note: "포스터 A-19"
 - year: 2020
   region: "국내"
   type: "학술대회"
   title: "FPN을 적용한 Faster R-CNN 보행자 검출"
   authors: "김상혁, 신현준, 곽내정, 송특섭"
   venue: "한국멀티미디어학회 하계학술발표대회"
-  note: "포스터 E-24"
 - year: 2020
   region: "국내"
   type: "학술지"
@@ -1316,7 +1307,6 @@
   title: "Edge-Enhanced Color Error Diffusion Using HVS"
   authors: "Nae-Joung Kwak, Dong-Jin Kwon, Young-Gil Kim, Jae-Hyeong Ahn"
   venue: "ICWES 2005"
-  note: "포스터 IT_P2_07"
   url: "https://kosae.or.kr/temp/final_program.pdf#page=82"
 - year: 2005
   region: "국제"
@@ -1324,7 +1314,6 @@
   title: "Efficient Watershed for Preserving the Boundary of the Object"
   authors: "Dong-Jin Kwon, Nae-Joung Kwak, Dong-Woo Kim, Un-Dong Jang, Jae-Hyeong Ahn"
   venue: "ICWES 2005"
-  note: "포스터 IT_P2_08"
   url: "https://kosae.or.kr/temp/final_program.pdf#page=82"
 - year: 2004
   region: "국제"
