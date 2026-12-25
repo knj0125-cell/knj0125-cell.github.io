@@ -54,6 +54,34 @@
   url: "https://doi.org/10.5392/JKCA.2026.26.07.085"
   research_area: trajectory
 - year: 2026
+  region: "국제"
+  type: "학술대회"
+  title: "Label Conflicts and Evaluation Units in NF-UNSW-NB15-v2: Effects on Open-Set Evaluation of Unseen Attacks"
+  venue: "한국콘텐츠학회 ICCC 2026, 151–152 · 국제 캡스톤 디자인 경진대회 D-2 세션 포스터 2번"
+  authors: "Jeon Min, Park Tae Sung, Chae Won Lee, Byoung-Yup Lee, Nae Joung Kwak"
+  url: "https://kocona.or.kr/pages/conference.php?ac_id=64"
+- year: 2026
+  region: "국제"
+  type: "학술대회"
+  title: "Performance Comparison of Ground Track and Heading Change Rate Features for ADS-B-Based Landing Approach Trajectory Prediction"
+  venue: "한국콘텐츠학회 ICCC 2026, 349–350 · 포스터 004"
+  authors: "Chae-Won Lee, Nae-Joung Kwak, Byoung-Yup Lee"
+  url: "https://kocona.or.kr/pages/conference.php?ac_id=64"
+- year: 2026
+  region: "국제"
+  type: "학술대회"
+  title: "Effect of a Reliability Input on Audio-Visual Fusion for Weakly Supervised Video Anomaly Detection: A Silence-Stratified Comparison on XD-Violence"
+  venue: "한국콘텐츠학회 ICCC 2026, 383–384 · 포스터 020"
+  authors: "Yu Jeong An, Nae Joung Kwak, Byeong-Yeop Lee"
+  url: "https://kocona.or.kr/pages/conference.php?ac_id=64"
+- year: 2026
+  region: "국제"
+  type: "학술대회"
+  title: "Comparison of Masked Self-Supervised Pre-training for Open-Set Network Intrusion Detection: Semantic Group versus Random Feature Masking"
+  venue: "한국콘텐츠학회 ICCC 2026, 577–578 · 포스터 108"
+  authors: "Tae Sung Park, Jeon Min, Chae Won Lee, Byeong Yeop Lee, Nae Joung Kwak"
+  url: "https://kocona.or.kr/pages/conference.php?ac_id=64"
+- year: 2026
   region: "국내"
   type: "학술대회"
   title: "항공기 착륙 궤적 예측을 위한 입력 특징 구성 방식에 따른 성능 비교 분석"
