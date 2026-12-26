@@ -1,11 +1,16 @@
 {% assign entries = include.entries | default: site.data.publications %}
 {% assign total = include.count | default: entries.size %}
 {% for paper in entries limit:total %}
+{% assign button_url = nil %}
+{% if paper.type == '학술지' and include.home != true %}{% assign button_url = paper.url %}{% endif %}
 <article class="paper" data-region="{{ paper.region }}" data-type="{{ paper.type }}"{% if paper.alternate_title %} data-alternate="{{ paper.alternate_title | escape }}"{% endif %}>
 {% if include.home %}<time>{{ paper.year }}</time>{% endif %}
 <div class="paper-info">
-<h3>{% if paper.url %}<a href="{{ paper.url | escape }}">{{ paper.title | escape }}&nbsp;↗</a>{% else %}{{ paper.title | escape }}{% endif %}</h3>
+<h3>{% if paper.url and button_url == nil %}<a href="{{ paper.url | escape }}">{{ paper.title | escape }}&nbsp;↗</a>{% else %}{{ paper.title | escape }}{% endif %}</h3>
 <div class="metadata">{% include citation.html paper=paper %}</div>
 </div>
+{% if button_url %}
+<a class="paper-link" href="{{ button_url | escape }}" target="_blank" rel="noopener noreferrer" aria-label="Paper: {{ paper.title | escape }} (새 탭)" title="새 탭에서 논문 보기">Paper</a>
+{% endif %}
 </article>
 {% endfor %}

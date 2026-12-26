@@ -9,7 +9,8 @@ const empty = document.querySelector("#empty");
 const normalize = value => value.toLowerCase().replace(/[\s‐–-]+/g, "");
 const papers = Array.from(document.querySelectorAll(".year .paper"), paper => {
   const year = paper.closest(".year").dataset.year;
-  const text = normalize(year + paper.dataset.region + paper.dataset.type + paper.textContent + (paper.dataset.alternate || ""));
+  const info = paper.querySelector(".paper-info");
+  const text = normalize(year + paper.dataset.region + paper.dataset.type + info.textContent + (paper.dataset.alternate || ""));
   return {paper, year, text};
 });
 
@@ -61,10 +62,11 @@ function referenceFor(paper, year) {
     if (locator) reference.append(locator.includes("–") ? "; pp. " : "; p. ", locator);
   }
   reference.append(".");
-  if (link?.hostname === "doi.org") {
-    const doi = link.cloneNode(false);
+  const sourceLink = link || paper.querySelector(".paper-link");
+  if (sourceLink?.hostname === "doi.org") {
+    const doi = link ? link.cloneNode(false) : document.createElement("span");
     doi.className = "doi";
-    doi.textContent = doi.href;
+    doi.textContent = sourceLink.href;
     reference.append(" ", doi);
   }
   return reference;
@@ -76,7 +78,7 @@ citationMode.addEventListener("click", () => {
   citationMode.textContent = citing ? "기본 보기" : "MDPI 인용 보기";
   for (const {paper, year} of papers) {
     paper.querySelector(".paper-info").hidden = citing;
-    if (citing) paper.append(referenceFor(paper, year));
+    if (citing) paper.prepend(referenceFor(paper, year));
     else paper.querySelector(".reference").remove();
   }
 });

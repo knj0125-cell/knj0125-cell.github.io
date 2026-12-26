@@ -78,10 +78,13 @@ h2{font-size:22px;letter-spacing:-.7px}
 .year+.year{border-top:1px solid #bbb}
 .year time{display:block;padding:8px 0;font:600 17px/1.4 "Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
 .year .paper{display:block;padding:8px 0;line-height:1.48;font-size:13px}
+.year .paper[data-type="학술지"]:not([hidden]){display:flex;align-items:center;gap:16px}
+.paper-link{display:inline-block;flex:none;margin-left:auto;padding:7px 16px;border-radius:99px;background:#242424;color:white;font-weight:600;line-height:1.5}
+.paper-link:hover,.paper-link:focus-visible{background:#000;text-decoration:none}
 .year .paper:last-child{border-bottom:0}
 .paper h3{font-size:16px;margin:0 0 2px;line-height:1.45}
 .year .paper h3{font-size:15px}
-.year .paper a:hover{color:black}
+.year .paper h3 a:hover,.year .reference a:hover{color:black}
 .metadata{color:#606060}
 .reference{color:#333;line-height:1.6;font-size:14px}
 .reference a:hover{text-decoration:underline}
@@ -139,6 +142,8 @@ h3{font-size:17px}
 footer .bar{flex-wrap:wrap;gap:6px;font-size:12px}
 }
 @media(max-width:540px){
+.year .paper[data-type="학술지"]:not([hidden]){flex-direction:column;align-items:flex-start;gap:8px;padding:12px 0}
+.paper-link{margin-left:0;padding:8px 18px}
 .profile{display:grid;grid-template-columns:auto 1fr;gap:0 16px}
 .identity{display:contents}
 .headshot{grid-row:1/4}

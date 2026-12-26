@@ -415,6 +415,7 @@
   volume: "3"
   issue: "1"
   pages: "99–114"
+  url: "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003172614"
 - year: 2024
   region: "국내"
   type: "학술지"
@@ -433,6 +434,7 @@
   volume: "4"
   issue: "1"
   pages: "50–63"
+  url: "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002974113"
 - year: 2023
   region: "국제"
   type: "학술지"
@@ -514,6 +516,7 @@
   volume: "5"
   issue: "1"
   pages: "95–103"
+  url: "https://ictaes.org/journal/digital-library/vol-05-no-01/ppemask-detection-and-facial-recognition-using-deep-learning/"
 - year: 2022
   region: "국제"
   type: "학술대회"
