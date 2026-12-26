@@ -387,6 +387,8 @@
   volume: "7"
   issue: "2"
   pages: "1–12"
+  url: "/assets/papers/ijae-2024-care-robot.pdf"
+  pdf_credit: "© ICT-AES"
 - year: 2024
   region: "국내"
   type: "학술지"
@@ -396,6 +398,8 @@
   volume: "7"
   issue: "2"
   pages: "45–58"
+  url: "/assets/papers/ijae-2024-abnormal-behavior-survey.pdf"
+  pdf_credit: "© ICT-AES"
 - year: 2024
   region: "국내"
   type: "학술지"
@@ -425,6 +429,8 @@
   volume: "7"
   issue: "1"
   pages: "21–32"
+  url: "/assets/papers/ijae-2024-speech-spoofing-cnn.pdf"
+  pdf_credit: "© ICT-AES"
 - year: 2023
   region: "국내"
   type: "학술지"

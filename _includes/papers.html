@@ -10,7 +10,7 @@
 <div class="metadata">{% include citation.html paper=paper %}</div>
 </div>
 {% if button_url %}
-<a class="paper-link" href="{{ button_url | escape }}" target="_blank" rel="noopener noreferrer" aria-label="Paper: {{ paper.title | escape }} (새 탭)" title="새 탭에서 논문 보기">Paper</a>
+<a class="paper-link" href="{{ button_url | relative_url | escape }}" target="_blank" rel="noopener noreferrer" aria-label="Paper: {{ paper.title | escape }} (새 탭)" title="새 탭에서 논문 보기{% if paper.pdf_credit %} · PDF {{ paper.pdf_credit | escape }}{% endif %}">Paper</a>
 {% endif %}
 </article>
 {% endfor %}
