@@ -23,7 +23,7 @@ h1,h2,h3,p{margin:0}
 h1{font-size:36px;line-height:1.3;letter-spacing:-1.4px}
 .identity h1{font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif;letter-spacing:0;font-size:32px}
 .divider{color:#999;font-weight:400}
-.identity h1 [lang=en],.summary h2 [lang=en]{font-family:"Segoe UI",Arial,sans-serif;letter-spacing:0;font-size:.93em}
+.identity h1 [lang=en],.home h2 [lang=en]{font-family:"Segoe UI",Arial,sans-serif;letter-spacing:0;font-size:.93em}
 .position{font-size:17px;font-weight:600;margin:8px 0 2px}
 .affiliation{line-height:1.5;color:#444}
 address{font-style:normal;color:#444;margin-top:12px;font-size:15px}
@@ -39,6 +39,11 @@ h2{font-size:22px;letter-spacing:-.7px}
 .home .bar,.heading{border-bottom:1px solid #222;padding-bottom:10px;align-items:baseline}
 .home section+section{margin-top:28px}
 .summary h2{color:#202020;margin-bottom:8px}
+.education ul{margin:8px 0 0;padding-left:1.35em;color:#333;letter-spacing:-.2px}
+.education li+li{margin-top:4px}
+.teaching-fields li div{display:grid;grid-template-columns:12em 1fr;gap:1em;text-wrap:balance}
+.teaching-fields strong{color:#202020}
+.teaching-fields p span{display:inline-block;max-width:100%}
 .all{font-size:14px;color:#454545;font-weight:600}
 .paper,.area{display:grid;grid-template-columns:72px 1fr;border-bottom:1px solid #e6e6e6;padding:13px 0;font-size:14px;color:#565656}
 .records{margin-top:32px}
@@ -123,6 +128,8 @@ h1{font-size:28px}
 address{margin-top:8px}
 .headshot{width:clamp(88px,29vw,142px)}
 .home,.sub{padding:30px 0}
+.teaching-fields li div{grid-template-columns:1fr;gap:0}
+.teaching-fields li+li{margin-top:10px}
 .paper{display:block;padding:16px 0}
 .area{display:block;padding:24px 0}
 .record,.year{display:block}
@@ -140,6 +147,11 @@ h3{font-size:17px}
 .eyebrow{font-size:19px}
 .summary,.bio{font-size:16px;line-height:1.74;margin:22px 0 30px}
 footer .bar{flex-wrap:wrap;gap:6px;font-size:12px}
+}
+@media(max-width:610px){
+.education h2{line-height:1.45}
+.education h2 .divider{display:none}
+.education h2 [lang=en]{display:block;font-size:17px;color:#555;font-weight:500}
 }
 @media(max-width:540px){
 .year .paper[data-type="학술지"]:not([hidden]){flex-direction:column;align-items:flex-start;gap:8px;padding:12px 0}
