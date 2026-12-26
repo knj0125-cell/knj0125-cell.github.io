@@ -89,7 +89,8 @@ time{font-size:17px;font-weight:600;line-height:1.4;color:#333;font-variant-nume
 .year .paper[data-type="학술지"]:not([hidden]){display:flex;align-items:center;gap:16px}
 .paper-info{min-width:0}
 .paper-link{display:inline-grid;place-items:center;flex:none;margin-left:auto;width:40px;height:40px;border-radius:50%}
-.paper-link:hover,.paper-link:focus-visible{box-shadow:0 0 0 3px #50b6ae33;text-decoration:none}
+.paper-link img{width:calc(40px * 2 / 3);height:auto;border-radius:50%}
+.paper-link:is(:hover,:focus-visible) img{box-shadow:0 0 0 3px #50b6ae33}
 .paper:last-child{border-bottom:0}
 .home .paper:last-child{padding-bottom:0}
 .paper h3{font-size:16px;margin:0 0 2px;line-height:1.45}
