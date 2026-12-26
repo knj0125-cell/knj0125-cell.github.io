@@ -4,7 +4,6 @@ const regions = filters.querySelectorAll("[data-region]");
 const search = filters.querySelector("input");
 const yearChoice = filters.querySelector("select");
 const statusText = document.querySelector("#result");
-const citationMode = document.querySelector("#citation-mode");
 const empty = document.querySelector("#empty");
 const normalize = value => value.toLowerCase().replace(/[\s‐–-]+/g, "");
 const papers = Array.from(document.querySelectorAll(".year .paper"), paper => {
@@ -12,75 +11,6 @@ const papers = Array.from(document.querySelectorAll(".year .paper"), paper => {
   const info = paper.querySelector(".paper-info");
   const text = normalize(year + paper.dataset.region + paper.dataset.type + info.textContent + (paper.dataset.alternate || ""));
   return {paper, year, text};
-});
-
-function citationName(name) {
-  if (!/^[A-Za-z]/.test(name)) return name;
-  const parts = name.trim().split(/\s+/);
-  if (parts.length === 1) return name;
-  const surname = parts.pop();
-  const initials = parts.map(part => part.split("-").map(syllable =>
-    syllable.split(/(?=[A-Z])/).map(word => word.charAt(0).toUpperCase() + ".").join("")
-  ).join("-")).join("");
-  return surname + ", " + initials;
-}
-
-function referenceFor(paper, year) {
-  const field = selector => paper.querySelector(selector)?.textContent || "";
-  const reference = document.createElement("div");
-  reference.className = "reference";
-  const authors = field(".authors").split(", ").map(citationName).join("; ");
-  if (authors) reference.append(authors.replace(/\.$/, "") + ". ");
-  const title = field("h3").replace(/\s*↗$/, "");
-  const link = paper.querySelector("h3 a");
-  if (link) {
-    const source = link.cloneNode(false);
-    source.textContent = title;
-    reference.append(source);
-  } else {
-    reference.append(title);
-  }
-  reference.append(/[.?!]$/.test(title) ? " " : ". ");
-  const venue = field(".venue");
-  const locator = field(".locator");
-  if (paper.dataset.type === "학술지") {
-    const journal = document.createElement("em");
-    journal.textContent = venue;
-    const date = document.createElement("strong");
-    date.textContent = year;
-    reference.append(journal, " ", date);
-    const volume = field(".volume");
-    if (volume) {
-      const number = document.createElement("em");
-      number.textContent = volume;
-      reference.append(", ", number);
-    }
-    if (locator) reference.append(", " + locator);
-  } else {
-    reference.append("In Proceedings of the " + venue);
-    if (!venue.endsWith(year)) reference.append(", " + year);
-    if (locator) reference.append(locator.includes("–") ? "; pp. " : "; p. ", locator);
-  }
-  reference.append(".");
-  const sourceLink = link || paper.querySelector(".paper-link");
-  if (sourceLink?.hostname === "doi.org") {
-    const doi = link ? link.cloneNode(false) : document.createElement("span");
-    doi.className = "doi";
-    doi.textContent = sourceLink.href;
-    reference.append(" ", doi);
-  }
-  return reference;
-}
-
-let citing = false;
-citationMode.addEventListener("click", () => {
-  citing = !citing;
-  citationMode.textContent = citing ? "기본 보기" : "MDPI 인용 보기";
-  for (const {paper, year} of papers) {
-    paper.querySelector(".paper-info").hidden = citing;
-    if (citing) paper.prepend(referenceFor(paper, year));
-    else paper.querySelector(".reference").remove();
-  }
 });
 
 function showResults() {
