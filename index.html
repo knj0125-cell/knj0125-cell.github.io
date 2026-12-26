@@ -47,7 +47,7 @@ layout: default
 </ul>
 </section>
 <section>
-<div class="bar"><h2>대표 논문</h2><a class="all" href="{{ '/publications/' | relative_url }}">논문 전체 보기 →</a></div>
+<div class="bar"><h2>대표 논문 <span class="divider" aria-hidden="true">|</span> <span lang="en">Selected Publications</span></h2><a class="all" href="{{ '/publications/' | relative_url }}">논문 전체 보기 →</a></div>
 {% assign selected = site.data.publications | where: "featured", true %}
 {% include papers.html entries=selected home=true count=3 %}
 </section>
