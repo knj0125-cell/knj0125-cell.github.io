@@ -81,7 +81,6 @@
   authors: "Min Jeon, Tae Sung Park, Chae Won Lee, Byoung-Yup Lee, Nae Joung Kwak"
   venue: "한국콘텐츠학회 ICCC 2026"
   pages: "151–152"
-  url: "https://kocona.or.kr/pages/conference.php?ac_id=64"
 - year: 2026
   region: "국제"
   type: "학술대회"
@@ -89,7 +88,6 @@
   authors: "Chae-Won Lee, Nae-Joung Kwak, Byoung-Yup Lee"
   venue: "한국콘텐츠학회 ICCC 2026"
   pages: "349–350"
-  url: "https://kocona.or.kr/pages/conference.php?ac_id=64"
 - year: 2026
   region: "국제"
   type: "학술대회"
@@ -97,7 +95,6 @@
   authors: "Yu Jeong An, Nae Joung Kwak, Byeong-Yeop Lee"
   venue: "한국콘텐츠학회 ICCC 2026"
   pages: "383–384"
-  url: "https://kocona.or.kr/pages/conference.php?ac_id=64"
 - year: 2026
   region: "국제"
   type: "학술대회"
@@ -105,7 +102,6 @@
   authors: "Tae Sung Park, Min Jeon, Chae Won Lee, Byeong Yeop Lee, Nae Joung Kwak"
   venue: "한국콘텐츠학회 ICCC 2026"
   pages: "577–578"
-  url: "https://kocona.or.kr/pages/conference.php?ac_id=64"
 - year: 2026
   region: "국내"
   type: "학술대회"
@@ -189,6 +185,7 @@
   authors: "Young-Suk Seo, Nae-Joung Kwak, Byoung-Yup Lee"
   venue: "한국콘텐츠학회 ICCC 2025"
   pages: "109–110"
+  url: "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12555753"
 - year: 2025
   region: "국제"
   type: "학술대회"
@@ -196,6 +193,7 @@
   authors: "Gyu Min Kim, Soo Min Nam, Dong Min Yun, Nae Joung Kwak, Byeong Yeop Lee"
   venue: "한국콘텐츠학회 ICCC 2025"
   pages: "111–112"
+  url: "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12555754"
 - year: 2025
   region: "국제"
   type: "학술대회"
@@ -203,6 +201,7 @@
   authors: "Fuka Ichikawa, Woo Jin Jung, Nae-joung Kwak, Young Chan Kim, Byoung-Yup Lee"
   venue: "한국콘텐츠학회 ICCC 2025"
   pages: "299–300"
+  url: "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12555840"
 - year: 2025
   region: "국제"
   type: "학술대회"
@@ -210,6 +209,7 @@
   authors: "Yu Jeong An, Go Eun Kim, Joo Young Park, Nae Joung Kwak, Young Chan Kim, Byoung-Yup Lee"
   venue: "한국콘텐츠학회 ICCC 2025"
   pages: "301–302"
+  url: "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12555841"
 - year: 2025
   region: "국제"
   type: "학술대회"
@@ -217,6 +217,7 @@
   authors: "Chae-Won Lee, Min-Jeong SunWoo, Min-Seo Choi, Nae-Joung Kwak, Young-Chan Kim, Byoung-Yup Lee"
   venue: "한국콘텐츠학회 ICCC 2025"
   pages: "303–304"
+  url: "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12555842"
 - year: 2025
   region: "국제"
   type: "학술대회"
@@ -224,6 +225,7 @@
   authors: "Woo Jin Jung, Fuka Ichikawa, Young Chan Kim, Nae-joung Kwak, Byoung-Yup Lee"
   venue: "한국콘텐츠학회 ICCC 2025"
   pages: "305–306"
+  url: "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12555843"
 - year: 2025
   region: "국제"
   type: "학술대회"
@@ -231,6 +233,7 @@
   authors: "Woo Jin Jung, Byoung-Yup Lee, Nae-joung Kwak"
   venue: "한국콘텐츠학회 ICCC 2025"
   pages: "469–470"
+  url: "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12555919"
 - year: 2025
   region: "국내"
   type: "학술지"
@@ -343,20 +346,19 @@
   authors: "NaeJoung Kwak, DongJu Kim"
   venue: "14th ICAEIC"
   pages: "256–263"
+  url: "https://app.rndcircle.io/lab/61370636-5343-4f93-a14c-319781d89d5e/conferences/cb591412-f00e-4a0d-a770-8084b7b883fe"
 - year: 2024
   region: "국제"
   type: "학술대회"
   title: "Android Malware Detection Using Deep Learning: Survey"
   authors: "NaeJoung Kwak"
   venue: "12th ICAEIC"
-  url: "https://ictaes.org/conference/archive/12th-icaeic-2024/"
 - year: 2024
   region: "국제"
   type: "학술대회"
   title: "Review on Malicious Codes Detection Using Deep Learning"
   authors: "NaeJoung Kwak"
   venue: "12th ICAEIC"
-  url: "https://ictaes.org/conference/archive/12th-icaeic-2024/"
 - year: 2024
   region: "국내"
   type: "학술지"
@@ -482,7 +484,7 @@
   authors: "NaeJoung Kwak, DongJu Kim"
   venue: "9th ICAEIC"
   pages: "183–186"
-  url: "https://ictaes.org/conference/archive/9th-icaeic-2022/"
+  url: "https://app.rndcircle.io/lab/61370636-5343-4f93-a14c-319781d89d5e/conferences/d47308d1-e844-4793-b3df-442b06a0af06"
 - year: 2022
   region: "국제"
   type: "학술지"
@@ -858,7 +860,6 @@
   venue: "ASP 2012"
   pages: "17"
   note: "초록"
-  url: "https://www.academia.edu/21083674/Advanced_signal_processing_International_conference_ASP_2012_March_30_31_2012_Olympic_Parktel_Seoul_Korea_conference_proceedings"
 - year: 2011
   region: "국제"
   type: "학술지"
@@ -1316,14 +1317,14 @@
   title: "Edge-Enhanced Color Error Diffusion Using HVS"
   authors: "Nae-Joung Kwak, Dong-Jin Kwon, Young-Gil Kim, Jae-Hyeong Ahn"
   venue: "ICWES 2005"
-  url: "https://kosae.or.kr/temp/final_program.pdf#page=82"
+  url: "https://app.rndcircle.io/lab/61370636-5343-4f93-a14c-319781d89d5e/conferences/29d2b27a-6ff3-4395-94d5-ad55c37b95e3"
 - year: 2005
   region: "국제"
   type: "학술대회"
   title: "Efficient Watershed for Preserving the Boundary of the Object"
   authors: "Dong-Jin Kwon, Nae-Joung Kwak, Dong-Woo Kim, Un-Dong Jang, Jae-Hyeong Ahn"
   venue: "ICWES 2005"
-  url: "https://kosae.or.kr/temp/final_program.pdf#page=82"
+  url: "https://app.rndcircle.io/lab/61370636-5343-4f93-a14c-319781d89d5e/conferences/33a1f6a2-58e1-4b05-a744-88cbefc11a4f"
 - year: 2004
   region: "국제"
   type: "학술지"
