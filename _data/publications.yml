@@ -484,7 +484,6 @@
   authors: "NaeJoung Kwak, DongJu Kim"
   venue: "9th ICAEIC"
   pages: "183–186"
-  url: "https://app.rndcircle.io/lab/61370636-5343-4f93-a14c-319781d89d5e/conferences/d47308d1-e844-4793-b3df-442b06a0af06"
 - year: 2022
   region: "국제"
   type: "학술지"
@@ -494,6 +493,7 @@
   volume: "72"
   issue: "3"
   pages: "4411–4431"
+  url: "https://doi.org/10.32604/cmc.2022.025378"
 - year: 2022
   region: "국내"
   type: "학술지"
