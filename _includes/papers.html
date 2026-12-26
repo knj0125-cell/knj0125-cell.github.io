@@ -11,10 +11,7 @@
 </div>
 {% if button_url %}
 <a class="paper-link" href="{{ button_url | relative_url | escape }}" target="_blank" rel="noopener noreferrer" aria-label="{{ paper.title | escape }} 논문 보기 (새 탭)" title="새 탭에서 논문 보기{% if paper.pdf_credit %} · PDF {{ paper.pdf_credit | escape }}{% endif %}">
-  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-    <path d="M10 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9l5 5v2M14 3v5h5M7 10h4M7 14h4"/>
-    <path d="M14 21l7-7m-6 0h6v6"/>
-  </svg>
+  <img src="{{ '/assets/paper-soft-teal.svg' | relative_url }}" width="40" height="40" alt="">
 </a>
 {% endif %}
 </article>
